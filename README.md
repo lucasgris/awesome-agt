@@ -18,6 +18,7 @@
 - [Automatic Transcription of Guitar Chords and Fingering from Audio](https://ieeexplore.ieee.org/document/6064873) - A method for extracting the fingering configurations automatically from a recorded guitar performance using HMMs, by BARBANCHO et al;
 - [Isolated guitar transcription using a deep belief network](https://peerj.com/articles/cs-109/) - Isolated guitar transcription using a deep belief network by BURLET and HINDLE;
 - [Diferentes abordagens evolutivas aplicadas no processo de transcrição automática de partituras musicais em tablaturas](http://search.ebscohost.com/login.aspx?direct=true&db=cat07269a&AN=utfpr.277940&lang=pt-br&site=eds-live&scope=site) - Evolutive algorithms for guitar transcription (in Portuguese);
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Other Resources
 
